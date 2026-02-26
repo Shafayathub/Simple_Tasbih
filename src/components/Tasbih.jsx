@@ -309,16 +309,6 @@ const Tasbih = () => {
       <div className="z-10 text-center">
         <p className="text-blue-400 text-xs opacity-50">رَمَضَان مُبَارَك</p>
       </div>
-
-      {/* CSS Animations */}
-      {/* <style>{`
-        @keyframes twinkle {
-          0%, 100% { opacity: 0.2; transform: scale(1); }
-          50% { opacity: 0.8; transform: scale(1.3); }
-        }
-        .scrollbar-hide::-webkit-scrollbar { display: none; }
-        .scrollbar-hide { -ms-overflow-style: none; scrollbar-width: none; }
-      `}</style> */}
     </div>
   );
 };
