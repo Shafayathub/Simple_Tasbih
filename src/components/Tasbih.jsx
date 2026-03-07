@@ -27,6 +27,12 @@ const DHIKR_LIST = [
     target: 100,
   },
   {
+    arabic: "اللهم صلِّ على سيدنا محمد وسلم عليه",
+    transliteration: "Dorud Sharif",
+    meaning: "O Allah, send blessings and peace upon our Prophet Muhammad.",
+    target: 100,
+  },
+  {
     arabic: "أَسْتَغْفِرُ اللَّهَ",
     transliteration: "Astaghfirullah",
     meaning: "I seek forgiveness from Allah",
